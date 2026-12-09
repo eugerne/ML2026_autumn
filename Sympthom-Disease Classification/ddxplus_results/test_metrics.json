@@ -1,0 +1,7 @@
+{
+    "selected_model": "CatBoost (optimized)",
+    "accuracy": 0.9962,
+    "macro_f1": 0.9954389090289554,
+    "weighted_f1": 0.9961557517004781,
+    "random_seed": 42
+}

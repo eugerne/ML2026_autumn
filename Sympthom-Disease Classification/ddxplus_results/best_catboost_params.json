@@ -1,0 +1,7 @@
+{
+    "iterations": 600,
+    "depth": 4,
+    "learning_rate": 0.0803134117264377,
+    "l2_leaf_reg": 2.503410215228042,
+    "use_class_weights": true
+}
