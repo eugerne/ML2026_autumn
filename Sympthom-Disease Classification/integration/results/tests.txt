@@ -1,0 +1,14 @@
+test_all_predictions (test_integration.TestIntegration.test_all_predictions) ... ok
+test_duplicate_columns (test_integration.TestIntegration.test_duplicate_columns) ... ok
+test_extra_column (test_integration.TestIntegration.test_extra_column) ... ok
+test_invalid_binary (test_integration.TestIntegration.test_invalid_binary) ... ok
+test_missing_column (test_integration.TestIntegration.test_missing_column) ... ok
+test_missing_value (test_integration.TestIntegration.test_missing_value) ... ok
+test_rank (test_integration.TestIntegration.test_rank) ... ok
+test_reordered_columns (test_integration.TestIntegration.test_reordered_columns) ... ok
+test_schema (test_integration.TestIntegration.test_schema) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.601s
+
+OK

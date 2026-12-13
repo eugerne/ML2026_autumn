@@ -1,0 +1,4 @@
+split,rows,features,schema_matches_model,label_rows_match,classes,missing_values,binary_columns_valid,count_disagreements
+train,24999,498,True,True,49,0,True,0
+val,10000,498,True,True,49,0,True,1
+test,10000,498,True,True,49,0,True,1

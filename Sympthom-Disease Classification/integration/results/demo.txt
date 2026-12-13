@@ -1,0 +1,9 @@
+DDXPlus — synthetic dataset demonstration only; not medical diagnosis.
+Row: 0; reference class: Bronchospasm / acute asthma exacerbation
+Predicted class: Bronchospasm / acute asthma exacerbation
+Correct: True
+ row_index  rank  class_id                               class_name  model_score
+         0     1        14 Bronchospasm / acute asthma exacerbation     0.877316
+         0     2        11                           Bronchiectasis     0.027459
+         0     3         6                       Allergic sinusitis     0.016775
+Scores are model outputs, not clinical probabilities.
